@@ -1,0 +1,75 @@
+body {
+      background-color: #2c036e;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    .card {
+      width: 350px;
+      margin: 50px auto;
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+      color: #fff;
+      background-image: url("https://i.pinimg.com/736x/19/f9/64/19f9640f20a02df6466036349a863dde.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    }
+
+    h1 {
+      color: #ffeb3b; 
+      text-shadow: 2px 2px 5px black;
+    }
+
+    p {
+      color: #ffffff;
+      background-color: rgba(0,0,0,0.4);
+      padding: 10px;
+      border-radius: 8px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      margin: 5px 0;
+      padding: 8px;
+      border-radius: 5px;
+    }
+    ul li:nth-child(1) {
+      background-color: #ffeb3b;
+      color: black;
+    }
+    ul li:nth-child(2) {
+      background-color: #4caf50;
+      color: white;
+    }
+    ul li:nth-child(3) {
+      background-color: #2196f3;
+      color: white;
+    }
+
+    img {
+      width: 150px;
+      border-radius: 50%;
+      border: 4px solid #fff;
+      margin: 15px 0;
+    }
+
+    button {
+      background-color: #ff5722;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background-color: #e64a19;
+    }
